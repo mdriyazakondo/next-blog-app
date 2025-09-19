@@ -10,7 +10,7 @@ const Hearder = () => {
           src={assets.logo}
           width={180}
           alt=""
-          className="w-[130px] sm:w-auto"
+          
         />
         <button className="flex items-center font-medium gap-2 py-1 px-3 sm:py-3 sm:px-6 border border-solid border-black cursor-pointer shadow-[-7px_7px_0px_#000000]">
           Get Start <Image src={assets.arrow} alt="" />
